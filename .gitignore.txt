@@ -1,0 +1,30 @@
+# MATLAB
+*.asv
+*.mex*
+*.m~
+slprj/
+*.autosave
+
+# Figures (optional - comment out if you want to commit figures)
+# *.fig
+# *.png
+# *.jpg
+
+# Data (keep .mat files in repo since they're not huge)
+# If your data files are large, uncomment below:
+# *.mat
+
+# Results (optional)
+# results/*.png
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editor backup files
+*~
+*.swp
+*.swo
