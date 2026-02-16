@@ -153,15 +153,18 @@ noise_centers = safe_indices(randperm(length(safe_indices), n_spikes));
 ## 📈 Visualization Gallery
 
 ### Raw Signal with Detection
-![Raw Signal](results/file05_raw.png)
+![05_01](https://github.com/user-attachments/assets/4adf6bb3-a170-484b-bda0-55fe82052e4d)
+
 *60-second recording with adaptive threshold (red line) and detected spikes (red dots)*
 
 ### Spike Waveforms
-![Waveforms](results/file05_waveforms.png)
+![05_02](https://github.com/user-attachments/assets/83b4c39d-08d8-43dd-9bc1-d7ddf6a99f98)
+
 *Left: Individual spikes + mean ± SEM. Middle: Noise snippets. Right: Direct comparison*
 
 ### 3D Principal Component Space
-![PCA 3D](results/file05_pca3d.png)
+![10_03](https://github.com/user-attachments/assets/95cf5116-99fc-4162-abf7-f83441191c9a)
+
 *Clear separation between spikes (green) and noise (black) in PC space*
 
 ---
